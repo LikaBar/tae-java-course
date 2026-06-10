@@ -1,3 +1,4 @@
+/** @author Lika Barnabishvili */
 package Homework7;
 import java.util.Arrays;
 public class Person implements Comparable<Person>{
