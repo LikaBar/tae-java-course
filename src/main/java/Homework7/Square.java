@@ -1,4 +1,9 @@
+/** @author Lika Barnabishvili */
 package Homework7;
 
-public class Square {
+public class Square implements Drawable {
+    @Override
+    public void draw() {
+        System.out.println("Drawing Square");
+    }
 }
