@@ -1,9 +1,10 @@
+/** @author Lika Barnabishvili */
 package Homework7;
 
-public abstract class Empoyee {
+public abstract class Employee {
     protected String name;
 
-    public Empoyee(String name) {
+    public Employee(String name) {
         this.name = name;
     }
 
